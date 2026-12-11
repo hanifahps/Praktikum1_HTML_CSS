@@ -1,0 +1,176 @@
+
+/* =========================================
+   1. CSS RESET
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   2. PENGATURAN HALAMAN
+   ========================================= */
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+
+/* =========================================
+   3. NAVIGATION BAR
+   ========================================= */
+
+nav {
+    background-color: #2563eb;
+    padding: 15px 25px;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   4. HEADER
+   ========================================= */
+
+header {
+    text-align: center;
+    padding: 35px 15px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    color: #555555;
+}
+
+
+/* =========================================
+   5. HERO / FOTO PROFIL
+   ========================================= */
+
+.hero {
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.hero img {
+    width: 110px;
+    height: 110px;
+
+    object-fit: cover;
+    border-radius: 50%;
+
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #555555;
+}
+
+
+/* =========================================
+   6. MAIN CONTENT
+   ========================================= */
+
+main {
+    width: 100%;
+    max-width: 750px;
+
+    margin: 25px auto;
+    padding: 0 20px;
+
+    line-height: 1.7;
+}
+
+main h2 {
+    font-size: 24px;
+    color: #2563eb;
+
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+main p {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   7. FOOTER
+   ========================================= */
+
+footer {
+    background-color: #f1f1f1;
+
+    text-align: center;
+    padding: 20px 15px;
+
+    margin-top: auto;
+}
+
+footer p {
+    font-size: 15px;
+    color: #444444;
+}
+
+
+/* =========================================
+   8. RESPONSIVE DESIGN
+   ========================================= */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        padding: 12px 15px;
+    }
+
+    main {
+        padding: 0 20px;
+    }
+
+    .hero img {
+        width: 100px;
+        height: 100px;
+    }
+
+}
